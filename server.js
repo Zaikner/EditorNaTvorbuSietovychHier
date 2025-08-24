@@ -16,6 +16,7 @@ var server = http.createServer(app);
 var io = new socket_io_1.Server(server);
 var bodyParser = require('body-parser');
 app.use(cookieParser());
+
 app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 app.set('view engine', 'pug');
@@ -44,4 +45,5 @@ var PORT = process.env.PORT || 8001;
 server.listen(PORT, function () { return console.log("Server running on port ".concat(PORT)); });
 SocketServer.setIo(io);
 SocketServer.serverListen();
-AccountManager.checkLogedAccounts();
+AccountManager.checkLogedAccounts();darwoshine@gmail.com
+  
